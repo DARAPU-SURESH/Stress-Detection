@@ -10,7 +10,7 @@ daily steps, sleep disorder, plus engineered features (sleep quality ratio,
 sleep debt hours). Stress mapping follows the thesis: 3–4 = Low, 5–6 = Medium,
 7–8 = High.
 
-## Algorithms (exactly as the thesis specifies)
+## Algorithms
 | Model | Test Accuracy | F1 (macro) | 5-fold CV |
 |---|---|---|---|
 | Logistic Regression | 96.0% | 0.958 | 95.7% |
