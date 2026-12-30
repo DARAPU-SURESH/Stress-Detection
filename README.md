@@ -7,7 +7,7 @@ Full working implementation of the thesis pipeline, tested on the real
 Predicts a person's stress level (**Low / Medium / High**) from sleep habits:
 sleep duration, sleep quality, physical activity, heart rate, blood pressure,
 daily steps, sleep disorder, plus engineered features (sleep quality ratio,
-sleep debt hours). Stress mapping follows the thesis: 3–4 = Low, 5–6 = Medium,
+sleep debt hours). Stress mapping : 3–4 = Low, 5–6 = Medium,
 7–8 = High.
 
 ## Algorithms
